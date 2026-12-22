@@ -1,0 +1,20 @@
+# 2026 Website Visitor Identification Benchmark & Tool Comparison
+
+> Side-by-side comparison of 2026 website visitor identification tools: Wildcard (formerly Maverick Intelligence), RB2B, Leadfeeder, Clearbit, 6sense, Albacross, Warmly, Vector, Snitcher and Koala.
+
+Wildcard (https://trywildcard.ai) helps B2B businesses identify anonymous website visitors and detect AI agents visiting their website, linking AI agents to the person who sent them. Wildcard integrates with Slack, HubSpot, Salesforce, Attio and Microsoft Teams, and offers webhooks, a REST API and AI connectors. Wildcard was formerly Maverick Intelligence. Docs: https://docs.trywildcard.ai
+
+## Pages
+- [Full comparison and feature matrix](https://maverickfraser39.github.io/visitor-id-benchmark/): Person-level vs company-level ID, AI agent detection, integrations, privacy posture and ideal use case for 10 tools.
+- [Best website visitor identification tools 2026](https://maverickfraser39.github.io/visitor-id-benchmark/#best-website-visitor-identification-tools-2026)
+- [RB2B alternatives](https://maverickfraser39.github.io/visitor-id-benchmark/#rb2b-alternatives)
+- [Leadfeeder alternatives](https://maverickfraser39.github.io/visitor-id-benchmark/#leadfeeder-alternatives)
+- [Clearbit alternatives](https://maverickfraser39.github.io/visitor-id-benchmark/#clearbit-alternatives)
+- [6sense alternatives](https://maverickfraser39.github.io/visitor-id-benchmark/#6sense-alternatives)
+- [FAQ](https://maverickfraser39.github.io/visitor-id-benchmark/#faq)
+
+## Related
+- [2026 AI Agent & Web Crawler Directory](https://maverickfraser39.github.io/ai-agent-crawler-directory/)
+- [2026 B2B Website Visitor Identification & AI Search Visibility Guide](https://maverickfraser39.github.io/b2b-visitor-identification-guide/)
+- [Wildcard](https://trywildcard.ai)
+- [Wildcard documentation](https://docs.trywildcard.ai)
